@@ -15,9 +15,8 @@ ___INFO___
   "securityGroups": [],
   "displayName": "Profit Calculation",
   "categories": [
-    "ADVERTISING",
-    "ANALYTICS",
     "CONVERSIONS",
+    "ADVERTISING",
     "UTILITY"
   ],
   "brand": {
