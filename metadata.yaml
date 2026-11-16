@@ -1,5 +1,5 @@
 homepage: 'https://lucnugteren.com/'
 documentation: 'https://github.com/lucnugteren/gtm_server_variable_template_profit'
 versions:
-  - sha: 86a99dbc1c1c77f307eff2a1e0435d113f21c4e6
+  - sha: a412bc3264adbd25fba609aded2115496a6138eb
     changeNotes: Initial release.
