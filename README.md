@@ -60,5 +60,7 @@ Countries, currencies and payment methods are matched case insensitive. Shipping
 - [Purchase Count tag template](https://github.com/lucnugteren/gtm_web_tag_template_purchase_count) for new vs. returning customers in Google Ads.
 - [User ID tag template](https://github.com/lucnugteren/gtm_web_tag_template_user_id) for external ID matching in Meta.
 - [Restore GCLID tag template](https://github.com/lucnugteren/gtm_web_tag_template_restore_gclid) for Safari-stripped click IDs.
+- [Identity Graph tag template](https://github.com/lucnugteren/gtm_server_tag_template_identity_graph) for a first-party user ID and touchpoints per channel in server GTM.
+- [Attribution Weight variable template](https://github.com/lucnugteren/gtm_server_variable_template_attribution_weight) to send each ad platform only its own share of a conversion.
 
 More at [lucnugteren.com/resources](https://lucnugteren.com/resources).
